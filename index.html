@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zamów obraz</title>
+</head>
+<body>
+<main>
+<h1>Zamów obraz</h1>
+<p class="sub">Ułóż zamówienie w czterech krokach. Podgląd i cena aktualizują się na bieżąco.</p>
+<div class="layout">
+<section class="card" aria-label="Formularz zamówienia">
+<ol class="steps" id="bar" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+<p class="stepname" id="stepname"></p>
+<h2 id="title" tabindex="-1"></h2>
+<div id="body"></div>
+<div class="nav"><button type="button" id="back">Wstecz</button><button type="button" id="next" class="primary">Dalej</button></div>
+</section>
+<aside class="card preview" aria-label="Podgląd i cena">
+<div class="tools"><button type="button" id="reset">Wyczyść szkic</button></div>
+<svg id="svg" viewBox="0 0 330 240" role="img" aria-label="Podgląd obrazu na ścianie nad kanapą"></svg>
+<p class="price-note" style="margin-top:8px">Kanapa ma 200 cm szerokości, to punkt odniesienia dla skali.</p>
+<p class="price" id="price" aria-live="polite"></p>
+<p class="price-note" id="eta"></p>
+</aside>
+</div>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
